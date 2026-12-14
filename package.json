@@ -170,7 +170,7 @@
     "whitespace": "git+https://github.com/atom-remastered/whitespace.git",
     "winreg": "^1.2.5",
     "wrap-guide": "git+https://github.com/atom-remastered/wrap-guide.git",
-    "yargs": "18.2.0"
+    "yargs": "18.2.1"
   },
   "packageDependencies": {
     "atom-dark-syntax": "file:./packages/atom-dark-syntax",
