@@ -30,7 +30,7 @@
     "autocomplete-atom-api": "git+https://github.com/atom-remastered/autocomplete-atom-api.git",
     "autocomplete-css": "git+https://github.com/atom/autocomplete-css.git#5307928",
     "autocomplete-html": "git+https://github.com/atom/autocomplete-html.git#cee2467",
-    "autocomplete-plus": "git+https://github.com/atom/autocomplete-plus.git#3bdb3f2",
+    "autocomplete-plus": "git+https://github.com/atom-remastered/autocomplete-plus.git#3bdb3f2",
     "autocomplete-snippets": "git+https://github.com/atom-remastered/autocomplete-snippets.git#2da0e23",
     "autoflow": "file:packages/autoflow",
     "autosave": "git+https://github.com/atom-remastered/autosave.git",
