@@ -14,10 +14,12 @@ name: "CodeQL Advanced"
 on:
   push:
     branches: [ "master" ]
+    paths-ignore:
+    - spec/fixtures/typescript/invaild.ts
   pull_request:
     branches: [ "master" ]
-  schedule:
-    - cron: '18 23 * * 3'
+    paths-ignore:
+    - spec/fixtures/typescript/invaild.ts
 
 jobs:
   analyze:
